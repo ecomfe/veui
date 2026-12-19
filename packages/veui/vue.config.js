@@ -51,6 +51,10 @@ module.exports = {
         'sinon$',
         require.resolve('sinon/pkg/sinon-esm.js')
       )
+      // Instrument component scripts once. Compiled templates share their .vue filename.
+      config.module
+        .rule('js')
+        .resourceQuery((query) => !query.includes('type=template'))
     }
 
     config.resolve.alias
