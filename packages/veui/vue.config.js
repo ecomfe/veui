@@ -48,9 +48,7 @@ module.exports = {
     if (process.env.NODE_ENV === 'test') {
       config.devtool('cheap-module-eval-source-map')
       // Instrument component scripts once. Compiled templates share their .vue filename.
-      config.module
-        .rule('js')
-        .resourceQuery((query) => !query.includes('type=template'))
+      config.module.rule('js').post()
     }
 
     config.resolve.alias
