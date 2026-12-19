@@ -112,3 +112,21 @@ Vue, vue-template-compiler, and deepmerge (no patched release reported).
 References: [Vue CLI 5 migration](https://cli.vuejs.org/migrations/migrate-from-v4.html),
 [webpack 5 migration](https://webpack.js.org/migrate/5/),
 [open repository alerts](https://github.com/ecomfe/veui/security/dependabot).
+
+## December 19 backlog
+
+All three GitHub API pages contained 224 open entries in total, including 19
+critical. Comparing the alert ranges with the lockfiles leaves 77 matches after
+#1248 and 10 after #1249. None of the 10 are critical. These counts describe
+the proposed branches. GitHub still tracks the default branch.
+
+The updated test and development servers use websocket-driver 0.8.3,
+engine.io 6.6.13, and socket.io-adapter 2.5.9. The latter two share a patched
+ws 8 release. Both installed cross-spawn lines have patched releases. The
+css-select 4 override uses css-what 8 in the SVG optimizer and build error
+formatter. Its CommonJS callers require Node 20.19 or later on the Node 20 line.
+
+The nine Vue/compiler/PostCSS entries above still match. The tenth is
+[glob #316](https://github.com/ecomfe/veui/security/dependabot/316).
+Karma and rimraf call glob 7 as a function with a callback. Migrating those
+callers to the current glob API needs a separate tooling change.
