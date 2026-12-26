@@ -130,3 +130,21 @@ The nine Vue/compiler/PostCSS entries above still match. The tenth is
 [glob #316](https://github.com/ecomfe/veui/security/dependabot/316).
 Karma and rimraf call glob 7 as a function with a callback. Migrating those
 callers to the current glob API needs a separate tooling change.
+
+## December 26 backlog
+
+The three API pages now contain 231 open entries on `main`. Eight entries
+opened since December 19, and GitHub withdrew glob #316. The previous PR head
+(`d533defc`) matched 15 of the current entries. The updated lockfile matches
+nine and covers 222, including all 19 critical entries.
+
+| New entries | Result on this branch |
+| --- | --- |
+| http-cache-semantics #321 | Already absent from the December 19 lockfile. |
+| domutils #322–327 | Both htmlparser2 lines now resolve domutils 4.1.2. SVGO and renderkid use css-select 7, which supplies its own `isTag` adapter method. css-select 4 expected that method to be exported by domutils. |
+| postcss-selector-parser #328 | The existing 6.1.6 and 7.2.1 versions are outside the advisory range. |
+
+The nine remaining entries are the six PostCSS and three Vue/runtime compiler
+entries listed above. The selector upgrade retains the Node 20.19 minimum
+already required by css-what. On Node 20.20.2 the SVGO selector, PrettyError
+renderer, both htmlparser2 feed parsers and Vue style extraction passed.

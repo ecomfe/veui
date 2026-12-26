@@ -78,7 +78,7 @@ export function useConfigurable (injectionKey, configurable) {
   const namespaces = realConfigurable.map((i) => i.namespace || '')
   return {
     mixins: [
-      useConfig(injectionKey, namespaces, override),
+      useConfig(injectionKey, namespaces),
       useProvider(internalKey, { override })
     ],
     computed: realConfigurable.reduce((acc, { namespace, props }) => {
