@@ -26,7 +26,6 @@
     "@babel/preset-env": "^7.29.14",
     "@babel/register": "^7.17.7",
     "ava": "^4.3.3",
-    "esm": "^3.2.25",
     "prettier": "^1.19.1",
     "veui": "workspace:*"
   },

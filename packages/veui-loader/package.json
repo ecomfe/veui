@@ -32,7 +32,6 @@
     "@babel/runtime": "^7.29.14",
     "@babel/register": "^7.17.7",
     "ava": "^4.3.3",
-    "esm": "^3.2.25",
     "raw-loader": "^4.0.2",
     "veui": "workspace:*",
     "veui-theme-dls": "workspace:*",

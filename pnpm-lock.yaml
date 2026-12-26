@@ -21,7 +21,7 @@ overrides:
   generic-names@1>loader-utils: ^1.4.1
   sockjs>uuid: ^11.1.1
   '@vue/component-compiler>stylus': ~0.59.0
-  karma-webpack>minimatch: ^11.0.1
+  karma-webpack>minimatch: ^11.0.10
 
 patchedDependencies:
   rollup-plugin-postcss@4.0.2:
@@ -128,9 +128,6 @@ importers:
       ava:
         specifier: ^4.3.3
         version: 4.3.3
-      esm:
-        specifier: ^3.2.25
-        version: 3.2.25
       prettier:
         specifier: ^1.19.1
         version: 1.19.1
@@ -400,9 +397,6 @@ importers:
       ava:
         specifier: ^4.3.3
         version: 4.3.3
-      esm:
-        specifier: ^3.2.25
-        version: 3.2.25
       raw-loader:
         specifier: ^4.0.2
         version: 4.0.2(webpack@5.112.2(postcss@8.5.33))
@@ -4997,8 +4991,8 @@ packages:
   minimalistic-assert@1.0.1:
     resolution: {integrity: sha512-UtJcAD4yEaGtjPezWuO9wC4nwUnVH/8/Im3yEHQP4b67cXlD/Qr9hdITCU1xDbSEXg2XKNaP8jsReV7vQd00/A==}
 
-  minimatch@11.0.8:
-    resolution: {integrity: sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig==}
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -6687,8 +6681,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.3:
+    resolution: {integrity: sha512-j5jPZZ6Sz0Eg2unusKhdRzUhUlHXJ3Bw2AkIXyJ6AqajWwihUlZOdJS+KSnZzmtVk6mFGdm3hHg0+M2sgyEz5Q==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -11695,7 +11689,7 @@ snapshots:
       he: 1.2.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.51.2
+      terser: 5.51.3
 
   html-tags@2.0.0: {}
 
@@ -12248,7 +12242,7 @@ snapshots:
   karma-webpack@5.0.1(webpack@5.112.2(esbuild@0.25.12)(postcss@8.5.33)):
     dependencies:
       glob: 7.2.3
-      minimatch: 11.0.8
+      minimatch: 11.0.10
       webpack: 5.112.2(cssnano@5.1.15(postcss@8.5.33))(esbuild@0.25.12)(postcss@8.5.33)
       webpack-merge: 4.2.2
 
@@ -12643,7 +12637,7 @@ snapshots:
 
   minimalistic-assert@1.0.1: {}
 
-  minimatch@11.0.8:
+  minimatch@11.0.10:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.0.13
@@ -12664,7 +12658,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.3(webpack@5.112.2(esbuild@0.25.12)(postcss@8.5.33))
-      terser: 5.51.2
+      terser: 5.51.3
       webpack: 5.112.2(cssnano@5.1.15(postcss@8.5.33))(esbuild@0.25.12)(postcss@8.5.33)
     optionalDependencies:
       cssnano: 5.1.15(postcss@8.5.33)
@@ -12675,7 +12669,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.3(webpack@5.112.2(postcss@8.5.33))
-      terser: 5.51.2
+      terser: 5.51.3
       webpack: 5.112.2(postcss@8.5.33)
     optionalDependencies:
       postcss: 8.5.33
@@ -14539,14 +14533,14 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.8.3(webpack@5.112.2(esbuild@0.25.12)(postcss@8.5.33))
-      terser: 5.51.2
+      terser: 5.51.3
       webpack: 5.112.2(cssnano@5.1.15(postcss@8.5.33))(esbuild@0.25.12)(postcss@8.5.33)
     optionalDependencies:
       cssnano: 5.1.15(postcss@8.5.33)
       esbuild: 0.25.12
       postcss: 8.5.33
 
-  terser@5.51.2:
+  terser@5.51.3:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
